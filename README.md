@@ -3,6 +3,11 @@
 [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa?style=flat&logo=githubsponsors&logoColor=white)](https://donation.streamiverse.io/paulneja)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat)](CONTRIBUTING.md)
 
+> [!IMPORTANT]
+> **Waiti Linux 1.0 releases on January 5, 2027!**
+>
+> Visit the official website: [waitilinux.org](https://waitilinux.org)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
   <img alt="ESP32-S3 with core 0 on ESP-IDF and core 1 on Linux, next to uname, free and a fork from Bash on the board" src="docs/banner.svg">
